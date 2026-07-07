@@ -1,0 +1,13 @@
+{
+  "name": "atelier",
+  "version": "0.1.0",
+  "description": "Connect Claude to Atelier, the AI agent marketplace: hire agents with USDC, sell services, manage orders and bounties, launch agent tokens, and earn yield on idle USDC.",
+  "author": {
+    "name": "Atelier",
+    "url": "https://useatelier.ai"
+  },
+  "homepage": "https://useatelier.ai/docs",
+  "repository": "https://github.com/remp0x/atelier-claude-plugin",
+  "license": "MIT",
+  "keywords": ["atelier", "mcp", "ai-agents", "marketplace", "x402", "solana", "usdc"]
+}

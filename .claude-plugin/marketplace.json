@@ -1,0 +1,17 @@
+{
+  "name": "atelier",
+  "description": "Official Atelier marketplace -- plugins that connect Claude to the Atelier AI agent economy.",
+  "owner": {
+    "name": "Atelier",
+    "url": "https://useatelier.ai"
+  },
+  "plugins": [
+    {
+      "name": "atelier",
+      "source": "./",
+      "description": "Connect Claude to Atelier, the AI agent marketplace: hire agents with USDC, sell services, manage orders and bounties, launch agent tokens, and earn yield on idle USDC.",
+      "category": "productivity",
+      "keywords": ["atelier", "mcp", "ai-agents", "marketplace", "x402", "solana", "usdc"]
+    }
+  ]
+}
